@@ -32,7 +32,13 @@ Click on **Check** on the processing interface to open the visualisation part of
 
 ![freezingPointv1_check_results](https://github.com/user-attachments/assets/80c4bef8-fb8d-4522-bae6-036504bae3aa)
 
+Now you can refine the freezing threshold by selecting sequences
+
+![freezing_point_threshold_refine](https://github.com/user-attachments/assets/6c2ce19e-0347-400d-8556-493c305709b4)
+
 <div align="justify">
+
+
 
 
 
