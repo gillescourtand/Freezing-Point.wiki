@@ -34,7 +34,7 @@ Click on **Check** on the processing interface to open the visualisation part of
 
 Now you can refine the freezing threshold by selecting sequences
 
-![freezing_point_threshold_refine](https://github.com/user-attachments/assets/6c2ce19e-0347-400d-8556-493c305709b4)
+![freezing_point_threshold_refine](https://github.com/user-attachments/assets/7b08ead9-29c2-455a-9ad4-3df79ecbc743)
 
 <div align="justify">
 
